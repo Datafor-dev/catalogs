@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "totals": {
-    "catalogs": 931,
-    "apis": 2803,
-    "live_catalogs": 96,
-    "live_apis": 351,
-    "brands": 286,
+    "catalogs": 930,
+    "apis": 2805,
+    "live_catalogs": 234,
+    "live_apis": 642,
+    "brands": 285,
     "countries": 93
   },
   "brands": [
@@ -165,7 +165,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -178,7 +180,9 @@
       "countries": [
         "Netherlands"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Netherlands"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -283,10 +287,10 @@
       ],
       "apis": 95,
       "types": [
-        "category-products",
-        "product-detail",
         "search",
         "sellers-offers",
+        "category-products",
+        "product-detail",
         "categories",
         "stock-availability",
         "sliders-banners"
@@ -344,7 +348,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -377,7 +383,12 @@
         "Portugal",
         "Spain"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "France",
+        "Italy",
+        "Portugal",
+        "Spain"
+      ],
       "apis": 6,
       "types": [
         "station-list"
@@ -752,7 +763,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -887,7 +900,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -900,7 +915,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -928,7 +945,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -972,7 +991,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -986,7 +1007,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -1162,7 +1185,9 @@
       "countries": [
         "Poland"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Poland"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -1175,7 +1200,9 @@
       "countries": [
         "Bulgaria"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Bulgaria"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -1195,7 +1222,15 @@
         "Netherlands",
         "Spain"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Belgium",
+        "France",
+        "Germany",
+        "Italy",
+        "Luxembourg",
+        "Netherlands",
+        "Spain"
+      ],
       "apis": 7,
       "types": [
         "station-list"
@@ -1208,7 +1243,9 @@
       "countries": [
         "Croatia"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Croatia"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -1281,7 +1318,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -1433,7 +1472,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -1463,7 +1504,9 @@
       "countries": [
         "Bulgaria"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Bulgaria"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -1526,7 +1569,17 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Portugal",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 32,
       "types": [
         "price-list",
@@ -1737,7 +1790,9 @@
       "countries": [
         "Croatia"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Croatia"
+      ],
       "apis": 3,
       "types": [
         "station-list",
@@ -1933,7 +1988,14 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Hungary",
+        "Poland",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 18,
       "types": [
         "price-list",
@@ -1969,7 +2031,15 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Portugal",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 22,
       "types": [
         "price-list",
@@ -1985,7 +2055,9 @@
       "countries": [
         "Poland"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Poland"
+      ],
       "apis": 2,
       "types": [
         "station-list",
@@ -2014,7 +2086,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list-pdf"
@@ -2042,7 +2116,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -2106,7 +2182,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -2199,7 +2277,12 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Greece",
+        "Portugal",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 19,
       "types": [
         "price-list",
@@ -2560,9 +2643,12 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
       "types": [
+        "search",
         "categories",
         "category-products"
       ]
@@ -2783,7 +2869,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -2810,7 +2898,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -2824,7 +2914,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 4,
       "types": [
         "search",
@@ -2853,7 +2945,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "price-list"
@@ -2866,9 +2960,12 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
       "types": [
+        "search",
         "categories",
         "category-products"
       ]
@@ -3057,7 +3154,14 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 17,
       "types": [
         "price-list",
@@ -3145,7 +3249,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -3161,7 +3267,12 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Greece",
+        "Poland",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 9,
       "types": [
         "price-list",
@@ -3205,7 +3316,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -3280,9 +3393,12 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
       "types": [
+        "search",
         "categories",
         "category-products"
       ]
@@ -3308,7 +3424,9 @@
       "countries": [
         "Croatia"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Croatia"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -3327,7 +3445,15 @@
         "Slovenia",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Portugal",
+        "Slovenia",
+        "Turkey"
+      ],
       "apis": 19,
       "types": [
         "price-list",
@@ -3397,7 +3523,13 @@
         "Portugal",
         "Spain"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Belgium",
+        "France",
+        "Poland",
+        "Portugal",
+        "Spain"
+      ],
       "apis": 7,
       "types": [
         "station-list"
@@ -3410,7 +3542,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 1,
       "types": [
         "station-list"
@@ -3647,7 +3781,13 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Greece",
+        "Hungary",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 21,
       "types": [
         "price-list",
@@ -3788,7 +3928,11 @@
         "Portugal",
         "Switzerland"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Poland",
+        "Portugal"
+      ],
       "apis": 11,
       "types": [
         "price-list",
@@ -3946,7 +4090,16 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 23,
       "types": [
         "price-list",
@@ -3961,7 +4114,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -4063,7 +4218,10 @@
         "Greece",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Greece",
+        "Turkey"
+      ],
       "apis": 3,
       "types": [
         "price-list",
@@ -4131,9 +4289,12 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
       "types": [
+        "search",
         "categories",
         "category-products"
       ]
@@ -4186,7 +4347,16 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Portugal",
+        "Slovenia",
+        "Switzerland"
+      ],
       "apis": 18,
       "types": [
         "price-list",
@@ -4277,7 +4447,17 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Portugal",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 24,
       "types": [
         "price-list",
@@ -4328,7 +4508,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 3,
       "types": [
         "station-list",
@@ -4463,7 +4645,17 @@
         "Switzerland",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Austria",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Poland",
+        "Portugal",
+        "Slovenia",
+        "Switzerland",
+        "Turkey"
+      ],
       "apis": 24,
       "types": [
         "price-list",
@@ -4493,7 +4685,9 @@
         "Portugal",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 6,
       "types": [
         "price-list",
@@ -4829,20 +5023,6 @@
       "types": [
         "category-products",
         "product-detail"
-      ]
-    },
-    {
-      "brand": "Zes",
-      "url": "https://datafor.dev/catalogs/zes",
-      "category": "EV Charging",
-      "countries": [
-        "Turkey"
-      ],
-      "live_countries": [],
-      "apis": 2,
-      "types": [
-        "station-list",
-        "station-availability"
       ]
     },
     {
