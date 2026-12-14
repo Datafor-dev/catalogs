@@ -39,8 +39,8 @@ Catalogs are counted per country: a brand sold in 78 countries is 78 catalogs, e
 |---|---|---|
 | [Google SERP](https://datafor.dev/products/serp-api) | Organic results, shopping ads and product cards by country | ✅ Live |
 | [Keyword Planner](https://datafor.dev/products/keyword-planner) | Monthly search volume, competition, CPC bids and trends, plus autocomplete suggestions | ✅ Live |
-| [URL Scraper](https://datafor.dev/products/url-scraper) | Any public page as Markdown, HTML, links, images or a screenshot | ✅ Live |
-| [Amazon](https://datafor.dev/products/amazon-tr-api) | Search and seller offers in 23 marketplaces | ✅ Live |
+| [Web Scraping API](https://datafor.dev/products/web-scraping-api) | Any public page as Markdown, HTML, links, images or a screenshot | ✅ Live |
+| [Amazon](https://datafor.dev/products/amazon-api) | Search and seller offers in 23 marketplaces | ✅ Live |
 | [Trendyol](https://datafor.dev/products/trendyol-api) | Search, store products and every seller's price for a product | ✅ Live |
 | [E-commerce](https://datafor.dev/products/ecommerce) | Any Shopify store's catalog; Inditex brands by country | ✅ Live |
 | [Logo API](https://datafor.dev/products/logo-api) | Any company's logo from a domain or name, as an image URL (0 credits) | ✅ Live |
