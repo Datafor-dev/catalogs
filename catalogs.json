@@ -1,11 +1,11 @@
 {
   "generated_at": "2026-12-14",
   "totals": {
-    "catalogs": 930,
-    "apis": 2805,
-    "live_catalogs": 234,
-    "live_apis": 642,
-    "brands": 285,
+    "catalogs": 1120,
+    "apis": 4176,
+    "live_catalogs": 717,
+    "live_apis": 2902,
+    "brands": 468,
     "countries": 93
   },
   "brands": [
@@ -100,17 +100,40 @@
       ]
     },
     {
-      "brand": "Adl",
+      "brand": "ADL",
       "url": "https://datafor.dev/catalogs/adl",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 6,
       "types": [
         "category-products",
         "product-detail",
+        "new-arrivals",
+        "categories",
+        "search",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Afnan",
+      "url": "https://datafor.dev/catalogs/afnan",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
         "new-arrivals"
       ]
     },
@@ -119,7 +142,7 @@
       "url": "https://datafor.dev/catalogs/air-arabia",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "United Arab Emirates"
       ],
       "live_countries": [],
       "apis": 2,
@@ -142,13 +165,15 @@
       ]
     },
     {
-      "brand": "Akakce",
+      "brand": "Akakçe",
       "url": "https://datafor.dev/catalogs/akakce",
       "category": "E-commerce",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 5,
       "types": [
         "category-products",
@@ -156,6 +181,40 @@
         "brochures",
         "search",
         "redirect-resolver"
+      ]
+    },
+    {
+      "brand": "ALDO",
+      "url": "https://datafor.dev/catalogs/aldo",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Aleph",
+      "url": "https://datafor.dev/catalogs/aleph",
+      "category": "Fashion",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -174,6 +233,23 @@
       ]
     },
     {
+      "brand": "Allbirds",
+      "url": "https://datafor.dev/catalogs/allbirds",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Allego",
       "url": "https://datafor.dev/catalogs/allego",
       "category": "EV Charging",
@@ -187,6 +263,23 @@
       "types": [
         "station-list",
         "station-detail"
+      ]
+    },
+    {
+      "brand": "Alo Yoga",
+      "url": "https://datafor.dev/catalogs/alo-yoga",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -231,6 +324,23 @@
       ]
     },
     {
+      "brand": "Altınbaşak",
+      "url": "https://datafor.dev/catalogs/alt-nbasak",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Amazon",
       "url": "https://datafor.dev/catalogs/amazon",
       "category": "E-commerce",
@@ -244,7 +354,6 @@
         "Germany",
         "India",
         "Ireland",
-        "Israel",
         "Italy",
         "Japan",
         "Mexico",
@@ -285,7 +394,7 @@
         "United Kingdom",
         "United States"
       ],
-      "apis": 95,
+      "apis": 93,
       "types": [
         "search",
         "sellers-offers",
@@ -315,6 +424,24 @@
       ]
     },
     {
+      "brand": "Amouage",
+      "url": "https://datafor.dev/catalogs/amouage",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Andalus",
       "url": "https://datafor.dev/catalogs/andalus",
       "category": "Retail & Services",
@@ -329,16 +456,141 @@
       ]
     },
     {
-      "brand": "Armaganoyuncak",
+      "brand": "Anfasic Dokhoon",
+      "url": "https://datafor.dev/catalogs/anfasic-dokhoon",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Antioch",
+      "url": "https://datafor.dev/catalogs/antioch",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Armaf",
+      "url": "https://datafor.dev/catalogs/armaf",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Armağan Oyuncak",
       "url": "https://datafor.dev/catalogs/armaganoyuncak",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 1,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 5,
       "types": [
-        "category-products"
+        "category-products",
+        "categories",
+        "search",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Armine",
+      "url": "https://datafor.dev/catalogs/armine",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Arzu Sabancı",
+      "url": "https://datafor.dev/catalogs/arzu-sabanc",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Asics",
+      "url": "https://datafor.dev/catalogs/asics",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -364,11 +616,39 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Atelier Rebul",
+      "url": "https://datafor.dev/catalogs/atelier-rebul",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -395,6 +675,24 @@
       ]
     },
     {
+      "brand": "Atyab Al Marshoud",
+      "url": "https://datafor.dev/catalogs/atyab-al-marshoud",
+      "category": "Retail & Services",
+      "countries": [
+        "Kuwait"
+      ],
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Audi",
       "url": "https://datafor.dev/catalogs/audi",
       "category": "Automotive",
@@ -414,10 +712,17 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 1,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 6,
       "types": [
-        "category-products"
+        "category-products",
+        "categories",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "product-urls"
       ]
     },
     {
@@ -436,31 +741,122 @@
       ]
     },
     {
+      "brand": "Avva",
+      "url": "https://datafor.dev/catalogs/avva",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Awox",
+      "url": "https://datafor.dev/catalogs/awox",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Bagmori",
+      "url": "https://datafor.dev/catalogs/bagmori",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Balparmak",
+      "url": "https://datafor.dev/catalogs/balparmak",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Bambah",
+      "url": "https://datafor.dev/catalogs/bambah",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Bambi",
       "url": "https://datafor.dev/catalogs/bambi",
       "category": "Grocery & Retail",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
-      "types": [
-        "categories",
-        "category-products"
-      ]
-    },
-    {
-      "brand": "Banabi",
-      "url": "https://datafor.dev/catalogs/banabi",
-      "category": "Retail & Services",
-      "countries": [
+      "live_countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "apis": 8,
       "types": [
+        "categories",
         "category-products",
-        "categories"
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -485,10 +881,41 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 1,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
       "types": [
-        "search"
+        "search",
+        "categories",
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Bath & Body Works",
+      "url": "https://datafor.dev/catalogs/bath-and-body-works",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -522,6 +949,23 @@
       "types": [
         "station-list",
         "charging-tariffs"
+      ]
+    },
+    {
+      "brand": "Bee'o",
+      "url": "https://datafor.dev/catalogs/bee-o",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -642,23 +1086,75 @@
         "Vietnam"
       ],
       "live_countries": [
+        "Albania",
+        "Andorra",
+        "Armenia",
+        "Austria",
+        "Azerbaijan",
+        "Bahrain",
+        "Belgium",
         "Bosnia",
+        "Bulgaria",
+        "Colombia",
+        "Costa Rica",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Dominican Republic",
         "Egypt",
+        "Estonia",
+        "Finland",
+        "France",
         "Georgia",
         "Germany",
+        "Greece",
+        "Hong Kong",
+        "Hungary",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jordan",
         "Kazakhstan",
+        "Kosovo",
+        "Kuwait",
+        "Latvia",
+        "Lebanon",
+        "Lithuania",
+        "Luxembourg",
         "Macedonia",
+        "Malaysia",
+        "Malta",
+        "Mexico",
+        "Montenegro",
         "Morocco",
+        "Netherlands",
+        "Norway",
         "Oman",
+        "Panama",
+        "Philippines",
+        "Poland",
+        "Portugal",
         "Qatar",
         "Romania",
         "Russia",
         "Saudi Arabia",
         "Serbia",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
         "Tunisia",
         "Turkey",
+        "Ukraine",
         "United Arab Emirates",
-        "United Kingdom"
+        "United Kingdom",
+        "United States",
+        "Uzbekistan"
       ],
       "apis": 390,
       "types": [
@@ -698,18 +1194,118 @@
       ]
     },
     {
-      "brand": "Beymenclub",
+      "brand": "Beymen Club",
       "url": "https://datafor.dev/catalogs/beymenclub",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 3,
       "types": [
         "categories",
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "BG Store",
+      "url": "https://datafor.dev/catalogs/bg-store",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Bikaldı",
+      "url": "https://datafor.dev/catalogs/bikald",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Birkenstock",
+      "url": "https://datafor.dev/catalogs/birkenstock",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Bisan",
+      "url": "https://datafor.dev/catalogs/bisan",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Bissell",
+      "url": "https://datafor.dev/catalogs/bissell",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -757,6 +1353,23 @@
       ]
     },
     {
+      "brand": "Bluemint",
+      "url": "https://datafor.dev/catalogs/bluemint",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Bmw",
       "url": "https://datafor.dev/catalogs/bmw",
       "category": "Automotive",
@@ -769,6 +1382,40 @@
       "apis": 1,
       "types": [
         "price-list"
+      ]
+    },
+    {
+      "brand": "Bonne Maman",
+      "url": "https://datafor.dev/catalogs/bonne-maman",
+      "category": "Grocery & Retail",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Bonne Nuit",
+      "url": "https://datafor.dev/catalogs/bonne-nuit",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -786,6 +1433,24 @@
         "hotel-detail",
         "room-rates",
         "hotel-list"
+      ]
+    },
+    {
+      "brand": "Bouguessa",
+      "url": "https://datafor.dev/catalogs/bouguessa",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -808,6 +1473,41 @@
       ]
     },
     {
+      "brand": "Brooklinen",
+      "url": "https://datafor.dev/catalogs/brooklinen",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "BumBum",
+      "url": "https://datafor.dev/catalogs/bumbum",
+      "category": "Fashion",
+      "countries": [
+        "Kuwait"
+      ],
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Bursaishakbey",
       "url": "https://datafor.dev/catalogs/bursaishakbey",
       "category": "Retail & Services",
@@ -823,13 +1523,37 @@
       ]
     },
     {
-      "brand": "Cagri",
+      "brand": "Cacharel",
+      "url": "https://datafor.dev/catalogs/cacharel",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Çağrı",
       "url": "https://datafor.dev/catalogs/cagri",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 3,
       "types": [
         "categories",
@@ -840,9 +1564,9 @@
     {
       "brand": "Car Switch",
       "url": "https://datafor.dev/catalogs/car-switch",
-      "category": "Retail & Services",
+      "category": "Automotive",
       "countries": [
-        "Turkey"
+        "United Arab Emirates"
       ],
       "live_countries": [],
       "apis": 1,
@@ -866,6 +1590,27 @@
       ]
     },
     {
+      "brand": "Carter's OshKosh",
+      "url": "https://datafor.dev/catalogs/carter-s-oshkosh",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Celikkayalar",
       "url": "https://datafor.dev/catalogs/celikkayalar",
       "category": "Retail & Services",
@@ -880,17 +1625,24 @@
       ]
     },
     {
-      "brand": "Ceptesok",
-      "url": "https://datafor.dev/catalogs/ceptesok",
+      "brand": "Chakra",
+      "url": "https://datafor.dev/catalogs/chakra",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "categories",
-        "category-products"
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -929,13 +1681,30 @@
       "url": "https://datafor.dev/catalogs/chips",
       "category": "Retail & Services",
       "countries": [
-        "Turkey"
+        "Kuwait"
       ],
       "live_countries": [],
       "apis": 2,
       "types": [
         "categories",
         "category-products"
+      ]
+    },
+    {
+      "brand": "Chubbies",
+      "url": "https://datafor.dev/catalogs/chubbies",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -955,6 +1724,51 @@
       ]
     },
     {
+      "brand": "City Hyper",
+      "url": "https://datafor.dev/catalogs/city-hyper",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Kuwait"
+      ],
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Clarks",
+      "url": "https://datafor.dev/catalogs/clarks",
+      "category": "Fashion",
+      "countries": [
+        "Qatar",
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Qatar",
+        "Saudi Arabia"
+      ],
+      "apis": 14,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Colins",
       "url": "https://datafor.dev/catalogs/colins",
       "category": "Fashion",
@@ -963,11 +1777,53 @@
         "Romania",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Romania",
+        "Turkey"
+      ],
       "apis": 6,
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "ColourPop",
+      "url": "https://datafor.dev/catalogs/colourpop",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Converse",
+      "url": "https://datafor.dev/catalogs/converse",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -982,6 +1838,40 @@
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "Cosmed",
+      "url": "https://datafor.dev/catalogs/cosmed",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Culture Kings",
+      "url": "https://datafor.dev/catalogs/culture-kings",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -1016,6 +1906,57 @@
       ]
     },
     {
+      "brand": "Dagi",
+      "url": "https://datafor.dev/catalogs/dagi",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Daniel Wellington",
+      "url": "https://datafor.dev/catalogs/daniel-wellington",
+      "category": "Fashion",
+      "countries": [
+        "Sweden"
+      ],
+      "live_countries": [
+        "Sweden"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Dark Seer",
+      "url": "https://datafor.dev/catalogs/dark-seer",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Ddiamond",
       "url": "https://datafor.dev/catalogs/ddiamond",
       "category": "Retail & Services",
@@ -1039,15 +1980,16 @@
       "live_countries": [
         "United States"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
-      "brand": "Defacto",
+      "brand": "DeFacto",
       "url": "https://datafor.dev/catalogs/defacto",
       "category": "Fashion",
       "countries": [
@@ -1056,7 +1998,9 @@
         "Morocco",
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 10,
       "types": [
         "category-products",
@@ -1094,6 +2038,136 @@
       ]
     },
     {
+      "brand": "Deniz Butik",
+      "url": "https://datafor.dev/catalogs/deniz-butik",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "DentrealStore",
+      "url": "https://datafor.dev/catalogs/dentrealstore",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Derimod",
+      "url": "https://datafor.dev/catalogs/derimod",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Dermoskin",
+      "url": "https://datafor.dev/catalogs/dermoskin",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Desa",
+      "url": "https://datafor.dev/catalogs/desa",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Desert Farms",
+      "url": "https://datafor.dev/catalogs/desert-farms",
+      "category": "Grocery & Retail",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Dice Kayek",
+      "url": "https://datafor.dev/catalogs/dice-kayek",
+      "category": "Fashion",
+      "countries": [
+        "France"
+      ],
+      "live_countries": [
+        "France"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Divarese",
       "url": "https://datafor.dev/catalogs/divarese",
       "category": "Retail & Services",
@@ -1107,19 +2181,39 @@
       ]
     },
     {
-      "brand": "Dominos",
+      "brand": "Domino's Pizza",
       "url": "https://datafor.dev/catalogs/dominos",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 4,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 5,
       "types": [
         "store-list",
         "restaurant-menu",
         "delivery-zones",
-        "campaigns"
+        "campaigns",
+        "categories"
+      ]
+    },
+    {
+      "brand": "Dossha",
+      "url": "https://datafor.dev/catalogs/dossha",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -1129,18 +2223,24 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "category-products",
         "product-detail",
-        "new-arrivals"
+        "new-arrivals",
+        "categories",
+        "search",
+        "stock-availability",
+        "campaigns"
       ]
     },
     {
       "brand": "Dubicars",
       "url": "https://datafor.dev/catalogs/dubicars",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
         "United Arab Emirates"
       ],
@@ -1165,6 +2265,23 @@
       ]
     },
     {
+      "brand": "Dukhni",
+      "url": "https://datafor.dev/catalogs/dukhni",
+      "category": "Retail & Services",
+      "countries": [
+        "United Kingdom"
+      ],
+      "live_countries": [
+        "United Kingdom"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "E_şarj",
       "url": "https://datafor.dev/catalogs/e-sarj",
       "category": "EV Charging",
@@ -1176,6 +2293,27 @@
       "types": [
         "station-list",
         "station-availability"
+      ]
+    },
+    {
+      "brand": "Edwards",
+      "url": "https://datafor.dev/catalogs/edwards",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -1253,6 +2391,45 @@
       ]
     },
     {
+      "brand": "Elevenish",
+      "url": "https://datafor.dev/catalogs/elevenish",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Elle Shoes",
+      "url": "https://datafor.dev/catalogs/elle-shoes",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Elocity",
       "url": "https://datafor.dev/catalogs/elocity",
       "category": "EV Charging",
@@ -1270,7 +2447,7 @@
       "url": "https://datafor.dev/catalogs/emirates",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "United Arab Emirates"
       ],
       "live_countries": [],
       "apis": 1,
@@ -1290,6 +2467,28 @@
       "types": [
         "station-list",
         "charging-tariffs"
+      ]
+    },
+    {
+      "brand": "English Home",
+      "url": "https://datafor.dev/catalogs/english-home",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -1340,6 +2539,23 @@
       ]
     },
     {
+      "brand": "ESN",
+      "url": "https://datafor.dev/catalogs/esn",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Germany"
+      ],
+      "live_countries": [
+        "Germany"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Esselunga",
       "url": "https://datafor.dev/catalogs/esselunga",
       "category": "Grocery & Retail",
@@ -1371,12 +2587,33 @@
       "url": "https://datafor.dev/catalogs/etihad",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "United Arab Emirates"
       ],
       "live_countries": [],
       "apis": 1,
       "types": [
         "flight-search"
+      ]
+    },
+    {
+      "brand": "Étoile La Boutique",
+      "url": "https://datafor.dev/catalogs/etoile-la-boutique",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -1404,11 +2641,33 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Evidea",
+      "url": "https://datafor.dev/catalogs/evidea",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -1422,6 +2681,68 @@
       "apis": 1,
       "types": [
         "category-products"
+      ]
+    },
+    {
+      "brand": "Evofone",
+      "url": "https://datafor.dev/catalogs/evofone",
+      "category": "E-commerce",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Exquise",
+      "url": "https://datafor.dev/catalogs/exquise",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Eyüp Sabri Tuncer",
+      "url": "https://datafor.dev/catalogs/eyup-sabri-tuncer",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -1458,11 +2779,70 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
       "types": [
         "search",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "category-products",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Fashion Nova",
+      "url": "https://datafor.dev/catalogs/fashion-nova",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Fellas",
+      "url": "https://datafor.dev/catalogs/fellas",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Fenty Beauty",
+      "url": "https://datafor.dev/catalogs/fenty-beauty",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -1482,13 +2862,15 @@
       ]
     },
     {
-      "brand": "File",
+      "brand": "File Market",
       "url": "https://datafor.dev/catalogs/file",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 4,
       "types": [
         "categories",
@@ -1533,12 +2915,18 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "categories",
         "category-products",
-        "product-detail"
+        "product-detail",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -1546,7 +2934,7 @@
       "url": "https://datafor.dev/catalogs/flydubai",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "United Arab Emirates"
       ],
       "live_countries": [],
       "apis": 1,
@@ -1590,6 +2978,24 @@
       ]
     },
     {
+      "brand": "Frank Body",
+      "url": "https://datafor.dev/catalogs/frank-body",
+      "category": "Retail & Services",
+      "countries": [
+        "Australia"
+      ],
+      "live_countries": [
+        "Australia"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "G2m",
       "url": "https://datafor.dev/catalogs/g2m",
       "category": "Retail & Services",
@@ -1609,11 +3015,33 @@
       "countries": [
         "Kuwait"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 5,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Galen Leather",
+      "url": "https://datafor.dev/catalogs/galen-leather",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -1631,17 +3059,46 @@
       ]
     },
     {
+      "brand": "GANT",
+      "url": "https://datafor.dev/catalogs/gant",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Gap",
       "url": "https://datafor.dev/catalogs/gap",
       "category": "Fashion",
       "countries": [
+        "Turkey",
         "United States"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 9,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -1697,6 +3154,24 @@
       ]
     },
     {
+      "brand": "Ghawali",
+      "url": "https://datafor.dev/catalogs/ghawali",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Gidasehri",
       "url": "https://datafor.dev/catalogs/gidasehri",
       "category": "Retail & Services",
@@ -1708,6 +3183,24 @@
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "Gizia",
+      "url": "https://datafor.dev/catalogs/gizia",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -1728,17 +3221,72 @@
       ]
     },
     {
-      "brand": "Goldenrose",
+      "brand": "Glossier",
+      "url": "https://datafor.dev/catalogs/glossier",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Godiva",
+      "url": "https://datafor.dev/catalogs/godiva",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Golden Rose",
       "url": "https://datafor.dev/catalogs/goldenrose",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "goodr",
+      "url": "https://datafor.dev/catalogs/goodr",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -1801,6 +3349,27 @@
       ]
     },
     {
+      "brand": "GS Store",
+      "url": "https://datafor.dev/catalogs/gs-store",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Gurmar",
       "url": "https://datafor.dev/catalogs/gurmar",
       "category": "Retail & Services",
@@ -1812,6 +3381,23 @@
       "types": [
         "categories",
         "category-products"
+      ]
+    },
+    {
+      "brand": "Gymshark",
+      "url": "https://datafor.dev/catalogs/gymshark",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -1918,7 +3504,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 8,
       "types": [
         "search",
@@ -1932,6 +3520,40 @@
       ]
     },
     {
+      "brand": "Hessa Falasi",
+      "url": "https://datafor.dev/catalogs/hessa-falasi",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "HexClad",
+      "url": "https://datafor.dev/catalogs/hexclad",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Hifilife",
       "url": "https://datafor.dev/catalogs/hifilife",
       "category": "Retail & Services",
@@ -1941,11 +3563,12 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -2004,9 +3627,27 @@
       ]
     },
     {
+      "brand": "Huda Beauty",
+      "url": "https://datafor.dev/catalogs/huda-beauty",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Hyperoptic",
       "url": "https://datafor.dev/catalogs/hyperoptic",
-      "category": "Travel",
+      "category": "Retail & Services",
       "countries": [
         "United Kingdom"
       ],
@@ -2049,6 +3690,27 @@
       ]
     },
     {
+      "brand": "Intersport",
+      "url": "https://datafor.dev/catalogs/intersport",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Ionity",
       "url": "https://datafor.dev/catalogs/ionity",
       "category": "EV Charging",
@@ -2077,6 +3739,23 @@
         "category-products",
         "product-detail",
         "new-arrivals"
+      ]
+    },
+    {
+      "brand": "iSTYLE",
+      "url": "https://datafor.dev/catalogs/istyle",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -2144,11 +3823,28 @@
       ]
     },
     {
+      "brand": "Jashanmal",
+      "url": "https://datafor.dev/catalogs/jashanmal",
+      "category": "E-commerce",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Jazeera",
       "url": "https://datafor.dev/catalogs/jazeera",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "Kuwait"
       ],
       "live_countries": [],
       "apis": 1,
@@ -2206,8 +3902,8 @@
       ]
     },
     {
-      "brand": "Juststandart",
-      "url": "https://datafor.dev/catalogs/juststandart",
+      "brand": "Jumbo",
+      "url": "https://datafor.dev/catalogs/jumbo",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
@@ -2220,6 +3916,80 @@
         "category-products",
         "product-detail",
         "stock-availability"
+      ]
+    },
+    {
+      "brand": "Junaid Perfumes",
+      "url": "https://datafor.dev/catalogs/junaid-perfumes",
+      "category": "Retail & Services",
+      "countries": [
+        "Bahrain"
+      ],
+      "live_countries": [
+        "Bahrain"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Juststandart",
+      "url": "https://datafor.dev/catalogs/juststandart",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "K7L Cosmetics",
+      "url": "https://datafor.dev/catalogs/k7l-cosmetics",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Karaköy Güllüoğlu",
+      "url": "https://datafor.dev/catalogs/karakoy-gulluoglu",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -2250,11 +4020,46 @@
       ]
     },
     {
+      "brand": "Kayali",
+      "url": "https://datafor.dev/catalogs/kayali",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Kayanee",
+      "url": "https://datafor.dev/catalogs/kayanee",
+      "category": "Fashion",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Kcs",
       "url": "https://datafor.dev/catalogs/kcs",
       "category": "Retail & Services",
       "countries": [
-        "Turkey"
+        "United Kingdom"
       ],
       "live_countries": [],
       "apis": 1,
@@ -2311,11 +4116,67 @@
       ]
     },
     {
+      "brand": "KIKO Milano",
+      "url": "https://datafor.dev/catalogs/kiko-milano",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Kip",
+      "url": "https://datafor.dev/catalogs/kip",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Kith",
+      "url": "https://datafor.dev/catalogs/kith",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Klinq",
       "url": "https://datafor.dev/catalogs/klinq",
       "category": "Retail & Services",
       "countries": [
-        "Turkey"
+        "Kuwait"
       ],
       "live_countries": [],
       "apis": 2,
@@ -2340,17 +4201,24 @@
       ]
     },
     {
-      "brand": "Koctas",
+      "brand": "Koçtaş",
       "url": "https://datafor.dev/catalogs/koctas",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "new-arrivals",
+        "stock-availability",
+        "product-urls"
       ]
     },
     {
@@ -2389,14 +4257,36 @@
       "url": "https://datafor.dev/catalogs/koton",
       "category": "Fashion",
       "countries": [
-        "Turkey"
+        "Kazakhstan",
+        "Oman",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Saudi Arabia",
+        "Serbia",
+        "Turkey",
+        "United Arab Emirates"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Kazakhstan",
+        "Oman",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Saudi Arabia",
+        "Serbia",
+        "Turkey",
+        "United Arab Emirates"
+      ],
+      "apis": 63,
       "types": [
         "category-products",
         "product-detail",
-        "new-arrivals"
+        "new-arrivals",
+        "categories",
+        "search",
+        "stock-availability",
+        "campaigns"
       ]
     },
     {
@@ -2415,16 +4305,122 @@
       ]
     },
     {
+      "brand": "Kumtel",
+      "url": "https://datafor.dev/catalogs/kumtel",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Kuwait Airways",
       "url": "https://datafor.dev/catalogs/kuwait-airways",
       "category": "Travel",
       "countries": [
-        "Turkey"
+        "Kuwait"
       ],
       "live_countries": [],
       "apis": 1,
       "types": [
         "flight-search"
+      ]
+    },
+    {
+      "brand": "Kylie Cosmetics",
+      "url": "https://datafor.dev/catalogs/kylie-cosmetics",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "L'Occitane",
+      "url": "https://datafor.dev/catalogs/l-occitane",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "La Vie En Rose",
+      "url": "https://datafor.dev/catalogs/la-vie-en-rose",
+      "category": "Fashion",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Lacoste",
+      "url": "https://datafor.dev/catalogs/lacoste",
+      "category": "Fashion",
+      "countries": [
+        "Czechia",
+        "Hungary",
+        "Poland",
+        "Slovakia",
+        "Turkey",
+        "Ukraine"
+      ],
+      "live_countries": [
+        "Czechia",
+        "Hungary",
+        "Poland",
+        "Slovakia",
+        "Turkey",
+        "Ukraine"
+      ],
+      "apis": 43,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
       ]
     },
     {
@@ -2468,6 +4464,41 @@
       ]
     },
     {
+      "brand": "Lattafa",
+      "url": "https://datafor.dev/catalogs/lattafa",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Lazzoni",
+      "url": "https://datafor.dev/catalogs/lazzoni",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "LC Waikiki",
       "url": "https://datafor.dev/catalogs/lc-waikiki",
       "category": "Fashion",
@@ -2495,6 +4526,28 @@
       ]
     },
     {
+      "brand": "Lee Cooper",
+      "url": "https://datafor.dev/catalogs/lee-cooper",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Lefties",
       "url": "https://datafor.dev/catalogs/lefties",
       "category": "Fashion",
@@ -2508,22 +4561,42 @@
         "Turkey",
         "United Arab Emirates"
       ],
-      "apis": 12,
+      "apis": 15,
       "types": [
         "categories",
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Les Benjamins",
+      "url": "https://datafor.dev/catalogs/les-benjamins",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
         "category-products",
         "product-detail",
         "stock-availability"
       ]
     },
     {
-      "brand": "Levis",
+      "brand": "Levi's",
       "url": "https://datafor.dev/catalogs/levis",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "category-products",
@@ -2537,7 +4610,9 @@
       "countries": [
         "Russia"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Russia"
+      ],
       "apis": 2,
       "types": [
         "categories",
@@ -2545,17 +4620,22 @@
       ]
     },
     {
-      "brand": "Linkedin",
+      "brand": "LinkedIn",
       "url": "https://datafor.dev/catalogs/linkedin",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 6,
       "types": [
         "jobs",
+        "job-detail",
         "company-profile",
+        "company-posts",
+        "post-detail",
         "company-employees"
       ]
     },
@@ -2574,6 +4654,41 @@
       ]
     },
     {
+      "brand": "Lounge Underwear",
+      "url": "https://datafor.dev/catalogs/lounge-underwear",
+      "category": "Fashion",
+      "countries": [
+        "United Kingdom"
+      ],
+      "live_countries": [
+        "United Kingdom"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Love Me Too",
+      "url": "https://datafor.dev/catalogs/love-me-too",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Loverepublic",
       "url": "https://datafor.dev/catalogs/loverepublic",
       "category": "Fashion",
@@ -2588,6 +4703,24 @@
         "category-products",
         "product-detail",
         "stock-availability"
+      ]
+    },
+    {
+      "brand": "Lug Von Siga",
+      "url": "https://datafor.dev/catalogs/lug-von-siga",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -2627,13 +4760,35 @@
       "url": "https://datafor.dev/catalogs/maag",
       "category": "Retail & Services",
       "countries": [
-        "Turkey"
+        "Russia"
       ],
       "live_countries": [],
       "apis": 2,
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "MAC Cosmetics",
+      "url": "https://datafor.dev/catalogs/mac-cosmetics",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
       ]
     },
     {
@@ -2651,6 +4806,49 @@
         "search",
         "categories",
         "category-products"
+      ]
+    },
+    {
+      "brand": "Mad Parfüm",
+      "url": "https://datafor.dev/catalogs/mad-parfum",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Madame Coco",
+      "url": "https://datafor.dev/catalogs/madame-coco",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -2672,7 +4870,6 @@
       "category": "Fashion",
       "countries": [
         "Albania",
-        "Algeria",
         "Andorra",
         "Armenia",
         "Australia",
@@ -2682,10 +4879,8 @@
         "Belarus",
         "Belgium",
         "Bosnia",
-        "Brazil",
         "Bulgaria",
         "Canada",
-        "Chile",
         "China",
         "Colombia",
         "Costa Rica",
@@ -2730,7 +4925,6 @@
         "Norway",
         "Oman",
         "Panama",
-        "Peru",
         "Philippines",
         "Poland",
         "Portugal",
@@ -2755,18 +4949,119 @@
         "United Arab Emirates",
         "United Kingdom",
         "United States",
-        "Uruguay",
         "Uzbekistan",
         "Vietnam"
       ],
-      "live_countries": [],
-      "apis": 263,
+      "live_countries": [
+        "Albania",
+        "Andorra",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahrain",
+        "Belarus",
+        "Belgium",
+        "Bosnia",
+        "Bulgaria",
+        "Canada",
+        "China",
+        "Colombia",
+        "Costa Rica",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Dominican Republic",
+        "Egypt",
+        "Estonia",
+        "Finland",
+        "France",
+        "Georgia",
+        "Germany",
+        "Greece",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indonesia",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kosovo",
+        "Kuwait",
+        "Latvia",
+        "Lebanon",
+        "Lithuania",
+        "Luxembourg",
+        "Macedonia",
+        "Malaysia",
+        "Malta",
+        "Mexico",
+        "Moldova",
+        "Montenegro",
+        "Morocco",
+        "Netherlands",
+        "New Zealand",
+        "Norway",
+        "Oman",
+        "Panama",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Saudi Arabia",
+        "Serbia",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "Tunisia",
+        "Turkey",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uzbekistan",
+        "Vietnam"
+      ],
+      "apis": 491,
       "types": [
         "product-urls",
         "product-detail",
         "stock-availability",
         "categories",
-        "category-products"
+        "category-products",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Maraton Sportswear",
+      "url": "https://datafor.dev/catalogs/maraton-sportswear",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -2779,11 +5074,12 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -2805,13 +5101,21 @@
       "url": "https://datafor.dev/catalogs/marksandspencer",
       "category": "Fashion",
       "countries": [
+        "Turkey",
         "United Kingdom"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 9,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -2824,9 +5128,27 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 4,
+      "apis": 5,
       "types": [
         "categories",
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Mattel",
+      "url": "https://datafor.dev/catalogs/mattel",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
         "category-products",
         "product-detail",
         "stock-availability"
@@ -2863,6 +5185,23 @@
       ]
     },
     {
+      "brand": "Medical Outfit",
+      "url": "https://datafor.dev/catalogs/medical-outfit",
+      "category": "Fashion",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Mercedes",
       "url": "https://datafor.dev/catalogs/mercedes",
       "category": "Automotive",
@@ -2875,6 +5214,24 @@
       "apis": 1,
       "types": [
         "price-list"
+      ]
+    },
+    {
+      "brand": "Meshki",
+      "url": "https://datafor.dev/catalogs/meshki",
+      "category": "Fashion",
+      "countries": [
+        "Australia"
+      ],
+      "live_countries": [
+        "Australia"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -2939,6 +5296,23 @@
       ]
     },
     {
+      "brand": "Mihyar",
+      "url": "https://datafor.dev/catalogs/mihyar",
+      "category": "Fashion",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Mini",
       "url": "https://datafor.dev/catalogs/mini",
       "category": "Automotive",
@@ -2951,6 +5325,28 @@
       "apis": 1,
       "types": [
         "price-list"
+      ]
+    },
+    {
+      "brand": "Miny Center",
+      "url": "https://datafor.dev/catalogs/miny-center",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
       ]
     },
     {
@@ -2971,6 +5367,24 @@
       ]
     },
     {
+      "brand": "Misela",
+      "url": "https://datafor.dev/catalogs/misela",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Mobile 2000",
       "url": "https://datafor.dev/catalogs/mobile2000",
       "category": "Retail & Services",
@@ -2980,6 +5394,45 @@
       "live_countries": [
         "Kuwait"
       ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Mopaş",
+      "url": "https://datafor.dev/catalogs/mopas",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "new-arrivals",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "More Nutrition",
+      "url": "https://datafor.dev/catalogs/more-nutrition",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Germany"
+      ],
+      "live_countries": [
+        "Germany"
+      ],
       "apis": 3,
       "types": [
         "category-products",
@@ -2988,33 +5441,16 @@
       ]
     },
     {
-      "brand": "Mopas",
-      "url": "https://datafor.dev/catalogs/mopas",
-      "category": "Retail & Services",
-      "countries": [
-        "Turkey"
-      ],
-      "live_countries": [],
-      "apis": 3,
-      "types": [
-        "categories",
-        "category-products",
-        "new-arrivals"
-      ]
-    },
-    {
       "brand": "Motery",
       "url": "https://datafor.dev/catalogs/motery",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
-        "Egypt",
-        "Jordan",
-        "Kuwait",
-        "Saudi Arabia",
-        "Turkey"
+        "Kuwait"
       ],
-      "live_countries": [],
-      "apis": 15,
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 3,
       "types": [
         "store-list",
         "model-list",
@@ -3024,7 +5460,7 @@
     {
       "brand": "Motory Jordan",
       "url": "https://datafor.dev/catalogs/motory-jordan",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
         "Jordan"
       ],
@@ -3036,18 +5472,94 @@
       ]
     },
     {
+      "brand": "Mous",
+      "url": "https://datafor.dev/catalogs/mous",
+      "category": "Retail & Services",
+      "countries": [
+        "United Kingdom"
+      ],
+      "live_countries": [
+        "United Kingdom"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Mubkhar",
+      "url": "https://datafor.dev/catalogs/mubkhar",
+      "category": "Retail & Services",
+      "countries": [
+        "Kuwait"
+      ],
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Mudo",
       "url": "https://datafor.dev/catalogs/mudo",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "category-products",
+        "product-detail",
+        "outlet-products",
+        "categories",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Muyu",
+      "url": "https://datafor.dev/catalogs/muyu",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 3,
       "types": [
         "category-products",
         "product-detail",
-        "outlet-products"
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "MVMT",
+      "url": "https://datafor.dev/catalogs/mvmt",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3078,6 +5590,62 @@
       ]
     },
     {
+      "brand": "Nautica",
+      "url": "https://datafor.dev/catalogs/nautica",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Nayomi",
+      "url": "https://datafor.dev/catalogs/nayomi",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Nayomi Dream",
+      "url": "https://datafor.dev/catalogs/nayomi-dream",
+      "category": "Fashion",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Nayu",
       "url": "https://datafor.dev/catalogs/nayu",
       "category": "Retail & Services",
@@ -3087,11 +5655,12 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -3104,11 +5673,12 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 3,
+      "apis": 4,
       "types": [
         "category-products",
         "product-detail",
-        "stock-availability"
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -3118,7 +5688,9 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "categories",
@@ -3170,6 +5742,24 @@
       ]
     },
     {
+      "brand": "Nocturne",
+      "url": "https://datafor.dev/catalogs/nocturne",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Noon",
       "url": "https://datafor.dev/catalogs/noon",
       "category": "E-commerce",
@@ -3201,14 +5791,51 @@
       ]
     },
     {
-      "brand": "Notino",
-      "url": "https://datafor.dev/catalogs/notino",
+      "brand": "Normod",
+      "url": "https://datafor.dev/catalogs/normod",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "North Sails",
+      "url": "https://datafor.dev/catalogs/north-sails",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Notino",
+      "url": "https://datafor.dev/catalogs/notino",
+      "category": "Fashion",
+      "countries": [
+        "France",
+        "Poland"
+      ],
       "live_countries": [],
-      "apis": 3,
+      "apis": 6,
       "types": [
         "categories",
         "category-products",
@@ -3230,6 +5857,28 @@
       ]
     },
     {
+      "brand": "Occasion",
+      "url": "https://datafor.dev/catalogs/occasion",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
       "brand": "Octopus",
       "url": "https://datafor.dev/catalogs/octopus",
       "category": "EV Charging",
@@ -3240,6 +5889,40 @@
       "apis": 1,
       "types": [
         "station-list"
+      ]
+    },
+    {
+      "brand": "Oh Polly",
+      "url": "https://datafor.dev/catalogs/oh-polly",
+      "category": "Fashion",
+      "countries": [
+        "United Kingdom"
+      ],
+      "live_countries": [
+        "United Kingdom"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Olipop",
+      "url": "https://datafor.dev/catalogs/olipop",
+      "category": "Grocery & Retail",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3340,6 +6023,24 @@
       ]
     },
     {
+      "brand": "Our Place",
+      "url": "https://datafor.dev/catalogs/our-place",
+      "category": "Retail & Services",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Oysho",
       "url": "https://datafor.dev/catalogs/oysho",
       "category": "Fashion",
@@ -3349,12 +6050,70 @@
       "live_countries": [
         "Turkey"
       ],
-      "apis": 4,
+      "apis": 5,
       "types": [
         "categories",
         "category-products",
         "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Panço",
+      "url": "https://datafor.dev/catalogs/panco",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Pangaia",
+      "url": "https://datafor.dev/catalogs/pangaia",
+      "category": "Fashion",
+      "countries": [
+        "United Kingdom"
+      ],
+      "live_countries": [
+        "United Kingdom"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
         "stock-availability"
+      ]
+    },
+    {
+      "brand": "Patagonia",
+      "url": "https://datafor.dev/catalogs/patagonia",
+      "category": "Fashion",
+      "countries": [
+        "Australia"
+      ],
+      "live_countries": [
+        "Australia"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -3362,14 +6121,41 @@
       "url": "https://datafor.dev/catalogs/penti",
       "category": "Fashion",
       "countries": [
+        "Romania",
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Romania",
+        "Turkey"
+      ],
+      "apis": 14,
       "types": [
         "categories",
         "category-products",
-        "product-detail"
+        "product-detail",
+        "search",
+        "new-arrivals",
+        "stock-availability",
+        "product-urls",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Penyemood",
+      "url": "https://datafor.dev/catalogs/penyemood",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -3379,11 +6165,19 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "new-arrivals",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -3479,6 +6273,28 @@
       ]
     },
     {
+      "brand": "Pierre Cardin",
+      "url": "https://datafor.dev/catalogs/pierre-cardin",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
       "brand": "Pinarsu",
       "url": "https://datafor.dev/catalogs/pinarsu",
       "category": "Grocery & Retail",
@@ -3491,6 +6307,23 @@
         "categories",
         "category-products",
         "delivery-zones"
+      ]
+    },
+    {
+      "brand": "Polène",
+      "url": "https://datafor.dev/catalogs/polene",
+      "category": "Fashion",
+      "countries": [
+        "France"
+      ],
+      "live_countries": [
+        "France"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3508,6 +6341,28 @@
         "category-products",
         "product-detail",
         "stock-availability"
+      ]
+    },
+    {
+      "brand": "Porland",
+      "url": "https://datafor.dev/catalogs/porland",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -3548,6 +6403,40 @@
       "apis": 1,
       "types": [
         "station-list"
+      ]
+    },
+    {
+      "brand": "Prev",
+      "url": "https://datafor.dev/catalogs/prev",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Princess Polly",
+      "url": "https://datafor.dev/catalogs/princess-polly",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3635,19 +6524,67 @@
         "Vietnam"
       ],
       "live_countries": [
+        "Albania",
+        "Andorra",
+        "Armenia",
+        "Austria",
+        "Azerbaijan",
+        "Bahrain",
         "Belarus",
+        "Belgium",
         "Bosnia",
+        "Bulgaria",
+        "Colombia",
+        "Costa Rica",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Dominican Republic",
         "Egypt",
+        "Estonia",
+        "Finland",
+        "France",
         "Georgia",
         "Germany",
+        "Greece",
         "Hungary",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jordan",
         "Kazakhstan",
+        "Kosovo",
+        "Kuwait",
+        "Latvia",
+        "Lebanon",
+        "Lithuania",
+        "Luxembourg",
         "Macedonia",
+        "Malaysia",
+        "Malta",
+        "Mexico",
+        "Montenegro",
         "Morocco",
+        "Netherlands",
+        "Oman",
+        "Panama",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Qatar",
         "Romania",
         "Russia",
         "Saudi Arabia",
         "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "Tunisia",
         "Turkey",
         "Ukraine",
         "United Kingdom"
@@ -3678,7 +6615,7 @@
     {
       "brand": "Q8Car",
       "url": "https://datafor.dev/catalogs/q8car",
-      "category": "E-commerce",
+      "category": "Automotive",
       "countries": [
         "Kuwait"
       ],
@@ -3692,11 +6629,13 @@
     {
       "brand": "Qatar Living",
       "url": "https://datafor.dev/catalogs/qatar-living",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
-        "Turkey"
+        "Qatar"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Qatar"
+      ],
       "apis": 2,
       "types": [
         "listings",
@@ -3706,11 +6645,13 @@
     {
       "brand": "Qatar Sale",
       "url": "https://datafor.dev/catalogs/qatar-sale",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
-        "Turkey"
+        "Qatar"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Qatar"
+      ],
       "apis": 2,
       "types": [
         "listings",
@@ -3720,15 +6661,56 @@
     {
       "brand": "Qmotor",
       "url": "https://datafor.dev/catalogs/qmotor",
-      "category": "Retail & Services",
+      "category": "Automotive",
       "countries": [
-        "Turkey"
+        "Qatar"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Qatar"
+      ],
       "apis": 2,
       "types": [
         "listings",
         "listing-detail"
+      ]
+    },
+    {
+      "brand": "Quadran",
+      "url": "https://datafor.dev/catalogs/quadran",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Raisa Vanessa",
+      "url": "https://datafor.dev/catalogs/raisa-vanessa",
+      "category": "Fashion",
+      "countries": [
+        "Switzerland"
+      ],
+      "live_countries": [
+        "Switzerland"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3758,6 +6740,24 @@
       ],
       "live_countries": [
         "United States"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Reeder",
+      "url": "https://datafor.dev/catalogs/reeder",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
       ],
       "apis": 3,
       "types": [
@@ -3796,6 +6796,23 @@
       ]
     },
     {
+      "brand": "Represent",
+      "url": "https://datafor.dev/catalogs/represent",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Reserved",
       "url": "https://datafor.dev/catalogs/reserved",
       "category": "Fashion",
@@ -3831,11 +6848,10 @@
       "countries": [
         "Estonia",
         "Latvia",
-        "Lithuania",
-        "Turkey"
+        "Lithuania"
       ],
       "live_countries": [],
-      "apis": 8,
+      "apis": 6,
       "types": [
         "category-products",
         "product-detail"
@@ -3844,7 +6860,7 @@
     {
       "brand": "Rossmann",
       "url": "https://datafor.dev/catalogs/rossmann",
-      "category": "Fashion",
+      "category": "Retail & Services",
       "countries": [
         "Albania",
         "Czechia",
@@ -3855,11 +6871,34 @@
         "Slovakia",
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 16,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 20,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "new-arrivals",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Rothy's",
+      "url": "https://datafor.dev/catalogs/rothy-s",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -3869,11 +6908,15 @@
       "countries": [
         "Kuwait"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 4,
       "types": [
         "search",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "category-products"
       ]
     },
     {
@@ -3905,6 +6948,50 @@
       ]
     },
     {
+      "brand": "Salomon",
+      "url": "https://datafor.dev/catalogs/salomon",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Samsonite",
+      "url": "https://datafor.dev/catalogs/samsonite",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Sariyermarket",
       "url": "https://datafor.dev/catalogs/sariyermarket",
       "category": "Grocery & Retail",
@@ -3915,6 +7002,50 @@
       "apis": 1,
       "types": [
         "category-products"
+      ]
+    },
+    {
+      "brand": "Schafer",
+      "url": "https://datafor.dev/catalogs/schafer",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Schwarzkopf Professional",
+      "url": "https://datafor.dev/catalogs/schwarzkopf-professional",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -3972,6 +7103,28 @@
       ]
     },
     {
+      "brand": "Setre",
+      "url": "https://datafor.dev/catalogs/setre",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Sharaf",
       "url": "https://datafor.dev/catalogs/sharaf",
       "category": "Retail & Services",
@@ -3981,12 +7134,15 @@
         "Qatar",
         "United Arab Emirates"
       ],
-      "live_countries": [],
-      "apis": 12,
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 13,
       "types": [
         "categories",
         "category-products",
-        "product-detail"
+        "product-detail",
+        "search"
       ]
     },
     {
@@ -4000,6 +7156,28 @@
       "apis": 1,
       "types": [
         "station-list"
+      ]
+    },
+    {
+      "brand": "Shaya Kahve",
+      "url": "https://datafor.dev/catalogs/shaya-kahve",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -4047,13 +7225,15 @@
       ]
     },
     {
-      "brand": "Sinapirlanta",
+      "brand": "Sina Pırlanta",
       "url": "https://datafor.dev/catalogs/sinapirlanta",
       "category": "Retail & Services",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "price-list",
@@ -4108,6 +7288,122 @@
       ]
     },
     {
+      "brand": "SNOC",
+      "url": "https://datafor.dev/catalogs/snoc",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Snocks",
+      "url": "https://datafor.dev/catalogs/snocks",
+      "category": "Fashion",
+      "countries": [
+        "Germany"
+      ],
+      "live_countries": [
+        "Germany"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Şok Market",
+      "url": "https://datafor.dev/catalogs/ceptesok",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "categories",
+        "category-products",
+        "search"
+      ]
+    },
+    {
+      "brand": "Sporjinal",
+      "url": "https://datafor.dev/catalogs/sporjinal",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "Sportive",
+      "url": "https://datafor.dev/catalogs/sportive",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
+      ]
+    },
+    {
+      "brand": "SPX",
+      "url": "https://datafor.dev/catalogs/spx",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Ssangyong",
       "url": "https://datafor.dev/catalogs/ssangyong",
       "category": "Automotive",
@@ -4124,6 +7420,26 @@
       ]
     },
     {
+      "brand": "Stanley 1913",
+      "url": "https://datafor.dev/catalogs/stanley-1913",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey",
+        "United States"
+      ],
+      "live_countries": [
+        "Turkey",
+        "United States"
+      ],
+      "apis": 8,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
       "brand": "Starbucks",
       "url": "https://datafor.dev/catalogs/starbucks",
       "category": "Retail & Services",
@@ -4136,6 +7452,44 @@
         "store-list",
         "restaurant-menu",
         "price-list"
+      ]
+    },
+    {
+      "brand": "Steve Madden",
+      "url": "https://datafor.dev/catalogs/steve-madden",
+      "category": "Fashion",
+      "countries": [
+        "United States"
+      ],
+      "live_countries": [
+        "United States"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Storish",
+      "url": "https://datafor.dev/catalogs/storish",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -4174,12 +7528,51 @@
         "Ukraine",
         "United Arab Emirates"
       ],
-      "apis": 56,
+      "apis": 68,
       "types": [
         "categories",
         "category-products",
         "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Sulalat",
+      "url": "https://datafor.dev/catalogs/sulalat",
+      "category": "Retail & Services",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
         "stock-availability"
+      ]
+    },
+    {
+      "brand": "Superkids",
+      "url": "https://datafor.dev/catalogs/superkids",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -4189,11 +7582,19 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
       "types": [
         "category-products",
-        "stock-availability"
+        "stock-availability",
+        "categories",
+        "search",
+        "product-detail",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
       ]
     },
     {
@@ -4203,11 +7604,19 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
       "types": [
         "category-products",
-        "new-arrivals"
+        "new-arrivals",
+        "categories",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -4226,6 +7635,24 @@
       "types": [
         "price-list",
         "model-list"
+      ]
+    },
+    {
+      "brand": "Swiss Arabian",
+      "url": "https://datafor.dev/catalogs/swiss-arabian",
+      "category": "Retail & Services",
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "live_countries": [
+        "United Arab Emirates"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -4273,7 +7700,7 @@
       "url": "https://datafor.dev/catalogs/taw9eel",
       "category": "Retail & Services",
       "countries": [
-        "Turkey"
+        "Kuwait"
       ],
       "live_countries": [],
       "apis": 2,
@@ -4300,6 +7727,27 @@
       ]
     },
     {
+      "brand": "Tefal",
+      "url": "https://datafor.dev/catalogs/tefal",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
       "brand": "Teknosa",
       "url": "https://datafor.dev/catalogs/teknosa",
       "category": "Retail & Services",
@@ -4312,6 +7760,46 @@
         "category-products",
         "product-detail",
         "sellers-offers"
+      ]
+    },
+    {
+      "brand": "Tekzen",
+      "url": "https://datafor.dev/catalogs/tekzen",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Tentree",
+      "url": "https://datafor.dev/catalogs/tentree",
+      "category": "Fashion",
+      "countries": [
+        "Canada"
+      ],
+      "live_countries": [
+        "Canada"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -4424,12 +7912,102 @@
         "United Kingdom",
         "United States"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Australia",
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Canada",
+        "Chile",
+        "Colombia",
+        "Croatia",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Japan",
+        "Jordan",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Macau",
+        "Malaysia",
+        "Mexico",
+        "Morocco",
+        "Netherlands",
+        "New Zealand",
+        "Norway",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Saudi Arabia",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "South Korea",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "Turkey",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States"
+      ],
       "apis": 165,
       "types": [
         "station-list",
         "charging-tariffs",
         "station-availability"
+      ]
+    },
+    {
+      "brand": "The Oodie",
+      "url": "https://datafor.dev/catalogs/the-oodie",
+      "category": "Fashion",
+      "countries": [
+        "Australia"
+      ],
+      "live_countries": [
+        "Australia"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
+      ]
+    },
+    {
+      "brand": "The Purest Solutions",
+      "url": "https://datafor.dev/catalogs/the-purest-solutions",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 4,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals"
       ]
     },
     {
@@ -4466,6 +8044,28 @@
       ]
     },
     {
+      "brand": "Trabzonspor Store",
+      "url": "https://datafor.dev/catalogs/trabzonspor-store",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
       "brand": "Trendyol",
       "url": "https://datafor.dev/catalogs/trendyol",
       "category": "E-commerce",
@@ -4492,13 +8092,18 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 4,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "store-list",
         "category-products",
         "restaurant-list",
-        "restaurant-menu"
+        "restaurant-menu",
+        "reviews",
+        "campaigns",
+        "categories"
       ]
     },
     {
@@ -4516,6 +8121,50 @@
         "station-list",
         "station-detail",
         "station-availability"
+      ]
+    },
+    {
+      "brand": "Tudors",
+      "url": "https://datafor.dev/catalogs/tudors",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
+      ]
+    },
+    {
+      "brand": "Tuğba Kuruyemiş",
+      "url": "https://datafor.dev/catalogs/tugba-kuruyemis",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -4551,11 +8200,39 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 2,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
       "types": [
         "category-products",
-        "product-detail"
+        "product-detail",
+        "categories",
+        "search",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Twigy",
+      "url": "https://datafor.dev/catalogs/twigy",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -4570,6 +8247,27 @@
       "types": [
         "category-products",
         "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Under Armour",
+      "url": "https://datafor.dev/catalogs/under-armour",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
       ]
     },
     {
@@ -4588,6 +8286,23 @@
       ]
     },
     {
+      "brand": "Urban Care",
+      "url": "https://datafor.dev/catalogs/urban-care",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Uspolo",
       "url": "https://datafor.dev/catalogs/uspolo",
       "category": "Fashion",
@@ -4600,6 +8315,28 @@
         "category-products",
         "product-detail",
         "new-arrivals"
+      ]
+    },
+    {
+      "brand": "Vakıf Mağaza",
+      "url": "https://datafor.dev/catalogs/vak-f-magaza",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -4628,6 +8365,28 @@
       "types": [
         "category-products",
         "product-detail"
+      ]
+    },
+    {
+      "brand": "Victoria's Secret",
+      "url": "https://datafor.dev/catalogs/victoria-s-secret",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "new-arrivals",
+        "product-detail",
+        "stock-availability",
+        "campaigns",
+        "product-urls"
       ]
     },
     {
@@ -4661,6 +8420,23 @@
         "price-list",
         "model-list",
         "campaigns"
+      ]
+    },
+    {
+      "brand": "Volta Motor",
+      "url": "https://datafor.dev/catalogs/volta-motor",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     },
     {
@@ -4771,18 +8547,80 @@
       ]
     },
     {
+      "brand": "Whites Pharmacy",
+      "url": "https://datafor.dev/catalogs/whites-pharmacy",
+      "category": "Retail & Services",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "live_countries": [
+        "Saudi Arabia"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "WMF",
+      "url": "https://datafor.dev/catalogs/wmf",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Wraith Esports",
+      "url": "https://datafor.dev/catalogs/wraith-esports",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Xcite",
       "url": "https://datafor.dev/catalogs/xcite",
       "category": "Retail & Services",
       "countries": [
         "Kuwait"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Kuwait"
+      ],
+      "apis": 4,
       "types": [
         "categories",
         "category-products",
-        "product-detail"
+        "product-detail",
+        "search"
       ]
     },
     {
@@ -4793,6 +8631,23 @@
         "Turkey"
       ],
       "live_countries": [],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
+      "brand": "Yalla Toys",
+      "url": "https://datafor.dev/catalogs/yalla-toys",
+      "category": "E-commerce",
+      "countries": [
+        "Qatar"
+      ],
+      "live_countries": [
+        "Qatar"
+      ],
       "apis": 3,
       "types": [
         "category-products",
@@ -4817,35 +8672,58 @@
     {
       "brand": "Yallamotor",
       "url": "https://datafor.dev/catalogs/yallamotor",
-      "category": "Travel",
+      "category": "Automotive",
       "countries": [
         "Bahrain",
         "Kuwait",
         "Oman",
         "Qatar",
         "Saudi Arabia",
-        "Turkey",
         "United Arab Emirates"
       ],
       "live_countries": [],
-      "apis": 14,
+      "apis": 12,
       "types": [
         "listings",
         "listing-detail"
       ]
     },
     {
-      "brand": "Yargici",
+      "brand": "Yargıcı",
       "url": "https://datafor.dev/catalogs/yargici",
       "category": "Fashion",
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
+      "live_countries": [
+        "Turkey"
+      ],
       "apis": 2,
       "types": [
         "categories",
         "category-products"
+      ]
+    },
+    {
+      "brand": "Yatsan",
+      "url": "https://datafor.dev/catalogs/yatsan",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 8,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns",
+        "sliders-banners"
       ]
     },
     {
@@ -4855,12 +8733,32 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 3,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 5,
       "types": [
         "restaurant-list",
         "restaurant-menu",
-        "reviews"
+        "reviews",
+        "campaigns",
+        "categories"
+      ]
+    },
+    {
+      "brand": "Yemeksepeti Market (Banabi)",
+      "url": "https://datafor.dev/catalogs/banabi",
+      "category": "Retail & Services",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 2,
+      "types": [
+        "category-products",
+        "categories"
       ]
     },
     {
@@ -5026,6 +8924,23 @@
       ]
     },
     {
+      "brand": "Zeynep Tosun",
+      "url": "https://datafor.dev/catalogs/zeynep-tosun",
+      "category": "Fashion",
+      "countries": [
+        "Austria"
+      ],
+      "live_countries": [
+        "Austria"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
+      ]
+    },
+    {
       "brand": "Zirhlitoptan",
       "url": "https://datafor.dev/catalogs/zirhlitoptan",
       "category": "Retail & Services",
@@ -5037,6 +8952,44 @@
       "types": [
         "categories",
         "category-products"
+      ]
+    },
+    {
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://datafor.dev/catalogs/zsa-zsa-zsu",
+      "category": "Fashion",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 7,
+      "types": [
+        "categories",
+        "category-products",
+        "search",
+        "product-detail",
+        "stock-availability",
+        "new-arrivals",
+        "campaigns"
+      ]
+    },
+    {
+      "brand": "Züber",
+      "url": "https://datafor.dev/catalogs/zuber",
+      "category": "Grocery & Retail",
+      "countries": [
+        "Turkey"
+      ],
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 3,
+      "types": [
+        "category-products",
+        "product-detail",
+        "stock-availability"
       ]
     }
   ]
