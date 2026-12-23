@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-23",
   "totals": {
     "catalogs": 1120,
-    "apis": 4176,
-    "live_catalogs": 717,
-    "live_apis": 2902,
+    "apis": 4180,
+    "live_catalogs": 718,
+    "live_apis": 2908,
     "brands": 468,
     "countries": 93
   },
@@ -1425,14 +1425,20 @@
       "countries": [
         "Turkey"
       ],
-      "live_countries": [],
-      "apis": 5,
+      "live_countries": [
+        "Turkey"
+      ],
+      "apis": 9,
       "types": [
         "hotel-search",
+        "hotel-prices",
+        "price-calendar",
+        "reviews",
+        "room-list",
+        "hotel-list",
         "destination-autocomplete",
         "hotel-detail",
-        "room-rates",
-        "hotel-list"
+        "room-rates"
       ]
     },
     {

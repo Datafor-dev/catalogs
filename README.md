@@ -55,10 +55,10 @@ Catalogs are counted per country: a brand sold in 78 countries is 78 catalogs, e
 | [EV Charging](#ev-charging) | 115 | 252 | 84 | 199 |
 | [E-commerce](#e-commerce) | 54 | 177 | 30 | 126 |
 | [Grocery & Retail](#grocery--retail) | 45 | 137 | 19 | 83 |
-| [Travel](#travel) | 10 | 16 | 0 | 0 |
+| [Travel](#travel) | 10 | 20 | 1 | 6 |
 | [Search engines](#core-apis-any-site-any-country) | 1 | 2 | 1 | 2 |
 | [Advertising](#core-apis-any-site-any-country) | 1 | 1 | 1 | 1 |
-| **Total** | **1,120** | **4,176** | **717** | **2902** |
+| **Total** | **1,120** | **4,180** | **718** | **2908** |
 
 ## What the APIs return
 
@@ -83,7 +83,7 @@ The most common API types across catalogs:
 | Sliders & Banners | 23 |
 | Listings | 18 |
 
-Plus 34 more specialised types (fuel prices, hotel rates, restaurant menus, job listings and others).
+Plus 36 more specialised types (fuel prices, hotel rates, restaurant menus, job listings and others).
 
 ## Fashion
 
@@ -587,13 +587,13 @@ Plus 34 more specialised types (fuel prices, hotel rates, restaurant menus, job 
 
 ## Travel
 
-10 brands, 10 catalogs, 16 APIs.
+10 brands, 10 catalogs, 20 APIs.
 
 | Brand | Countries | APIs | Types | Status |
 |---|---|---:|---|---|
 | [Air Arabia](https://datafor.dev/catalogs/air-arabia) | United Arab Emirates | 2 | Flight Search, Fares | Roadmap |
 | [Ajet](https://datafor.dev/catalogs/ajet) | Turkey | 1 | Flight Search | Roadmap |
-| [Booking](https://datafor.dev/catalogs/booking) | Turkey | 5 | Hotel Search, Destination Autocomplete, Hotel Detail, Room Rates, Hotel List | Roadmap |
+| [Booking](https://datafor.dev/catalogs/booking) | Turkey | 9 | Hotel Search, Hotel Prices, Price Calendar, Reviews, Room List, Hotel List, Destination Autocomplete, Hotel Detail, Room Rates | Live |
 | [Emirates](https://datafor.dev/catalogs/emirates) | United Arab Emirates | 1 | Flight Search | Roadmap |
 | [Etihad](https://datafor.dev/catalogs/etihad) | United Arab Emirates | 1 | Flight Search | Roadmap |
 | [Flydubai](https://datafor.dev/catalogs/flydubai) | United Arab Emirates | 1 | Flight Search | Roadmap |
